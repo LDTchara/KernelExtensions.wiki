@@ -1,34 +1,28 @@
 # KernelExtensions Wiki
-
-## 中文导航 / Chinese Pages
-### 按系统分类 / By System
+## 中文导航
+### 按系统分类
 - [自定义试炼](zh/Custom-Trial-System)
 - [虚拟机攻击](zh/VM-Attack-System)
-- [飞机守护进程](zh/Aircraft-Daemon-System)
-- [自定义动作](zh/Custom-Actions)
-
-### 按组件分类 / By Component
+- [飞机Daemon](zh/Aircraft-Daemon-System)
+- [自定义Action](zh/Custom-Actions)
+### 按组件分类
 - [可执行程序](zh/Executables)
-- [守护进程](zh/Daemons)
-- [动作参考](zh/Actions)
+- [Daemon](zh/Daemons)
+- [Action](zh/Actions)
 - [配置文件](zh/Configuration-Files)
 - [工具类](zh/Utility-Classes)
-- [补丁与 Harmony](zh/Patches-and-Harmony)
-
-### 其他 / Other
+- [Harmony补丁](zh/Patches-and-Harmony)
+### 其他
 - [安装与卸载](zh/Installation)
 - [扩展作者指南](zh/Extension-Author-Guide)
 - [更新日志](zh/Changelog)
-
 ---
-
 ## English Navigation
 ### Systems
 - [Custom Trial](Custom-Trial-System)
 - [VM Attack](VM-Attack-System)
 - [Aircraft Daemon](Aircraft-Daemon-System)
 - [Custom Actions](Custom-Actions)
-
 ### Components
 - [Executables](Executables)
 - [Daemons](Daemons)
@@ -36,7 +30,6 @@
 - [Configuration Files](Configuration-Files)
 - [Utility Classes](Utility-Classes)
 - [Patches & Harmony](Patches-and-Harmony)
-
 ### Other
 - [Installation](Installation)
 - [Extension Author Guide](Extension-Author-Guide)
