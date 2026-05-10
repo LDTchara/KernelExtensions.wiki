@@ -4,6 +4,7 @@
 - [自定义试炼](zh/Custom-Trial-System)
 - [虚拟机攻击](zh/VM-Attack-System)
 - [飞机Daemon](zh/Aircraft-Daemon-System)
+- [杂项](zh/Misc)
 ### 按组件分类
 - [可执行程序](zh/Executables)
 - [Daemon](zh/Daemons)
@@ -21,6 +22,7 @@
 - [Custom Trial](Custom-Trial-System)
 - [VM Attack](VM-Attack-System)
 - [Aircraft Daemon](Aircraft-Daemon-System)
+- [Misc](Misc)
 ### Components
 - [Executables](Executables)
 - [Daemons](Daemons)
