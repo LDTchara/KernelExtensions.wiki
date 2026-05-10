@@ -1,21 +1,21 @@
 # KernelExtensions Wiki
 ## 中文导航
 ### 按系统分类
-- [自定义试炼](zh/Custom-Trial-System)
-- [虚拟机攻击](zh/VM-Attack-System)
-- [飞机Daemon](zh/Aircraft-Daemon-System)
-- [杂项](zh/Misc)
+- [自定义试炼](自定义试炼系统)
+- [虚拟机攻击](VM攻击系统)
+- [飞机Daemon](飞机Daemon)
+- [杂项](杂项)
 ### 按组件分类
-- [可执行程序](zh/Executables)
-- [Daemon](zh/Daemons)
-- [Action](zh/Actions)
-- [配置文件](zh/Configuration-Files)
-- [工具类](zh/Utility-Classes)
-- [Harmony补丁](zh/Patches-and-Harmony)
+- [可执行程序](可执行程序)
+- [Daemon](Daemon守护进程)
+- [Action](Action文件)
+- [配置文件](配置文件)
+- [工具类](工具类)
+- [Harmony补丁](Harmony补丁)
 ### 其他
-- [安装与卸载](zh/Installation)
-- [扩展作者指南](zh/Extension-Author-Guide)
-- [更新日志](zh/Changelog)
+- [安装与卸载](安装与卸载)
+- [扩展作者指南](扩展作者指南)
+- [更新日志](更新日志)
 ---
 ## English Navigation
 ### Systems
