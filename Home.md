@@ -15,6 +15,7 @@ Each system has separate Chinese and English pages.
 | Custom Trial / 自定义试炼 | [Custom Trial System](./Custom-Trial-System) | [自定义试炼系统](./zh/Custom-Trial-System) |
 | VM Attack / 虚拟机攻击 | [VM Attack System](./VM-Attack-System) | [VM攻击系统](./zh/VM-Attack-System) |
 | Aircraft Daemon / 飞机Daemon | [Aircraft Daemon System](./Aircraft-Daemon-System) | [飞机Daemon系统](./zh/Aircraft-Daemon-System) |
+| Misc / 杂项 | [Misc](./Misc) | [杂项](./zh/Misc) |
 
 ---
 
