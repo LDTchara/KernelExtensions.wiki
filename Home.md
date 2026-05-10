@@ -15,7 +15,6 @@ Each system has separate Chinese and English pages.
 | Custom Trial / 自定义试炼 | [Custom Trial System](./Custom-Trial-System) | [自定义试炼系统](./zh/Custom-Trial-System) |
 | VM Attack / 虚拟机攻击 | [VM Attack System](./VM-Attack-System) | [VM攻击系统](./zh/VM-Attack-System) |
 | Aircraft Daemon / 飞机Daemon | [Aircraft Daemon System](./Aircraft-Daemon-System) | [飞机Daemon系统](./zh/Aircraft-Daemon-System) |
-| Custom Actions / 自定义动作 | [Custom Actions](./Custom-Actions) | [自定义Action](./zh/Custom-Actions) |
 
 ---
 
@@ -28,7 +27,7 @@ Browse by technical category.
 |-----------------|--------------|----------|
 | Executables / 可执行程序 | [Executables](./Executables) | [可执行程序](./zh/Executables) |
 | Daemons / 守护进程 | [Daemons](./Daemons) | [Daemon](./zh/Daemons) |
-| Actions / 自定义动作 | [Actions](./Actions) | [Action](./zh/Actions) |
+| Actions / 自定义Action | [Actions](./Actions) | [Action](./zh/Actions) |
 | Configuration Files / 配置文件 | [Configuration-Files](./Configuration-Files) | [配置文件](./zh/Configuration-Files) |
 | Utility Classes / 工具类 | [Utility-Classes](./Utility-Classes) | [工具类](./zh/Utility-Classes) |
 | Patches & Harmony / 补丁 | [Patches-and-Harmony](./Patches-and-Harmony) | [Harmony补丁](./zh/Patches-and-Harmony) |
