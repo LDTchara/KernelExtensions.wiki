@@ -64,5 +64,4 @@ Browse by technical category.
 
 ---
 
-> 📥 源码与问题反馈：[GitHub 仓库](https://github.com/LDTchara/KernelExtensions)  
-> 📥 Source & issues: [GitHub Repository](https://github.com/LDTchara/KernelExtensions)
+> 📥 源码与问题反馈 / Source & issues：[GitHub 仓库 / GitHub Repository](https://github.com/LDTchara/KernelExtensions)  
