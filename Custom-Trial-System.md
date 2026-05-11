@@ -190,6 +190,6 @@ Language‑file‑based localisation will be added in the future.
 ## See Also
 
 - [Home](./Home) – Return to main index
-- [Custom Trial System (Chinese) ](./自定义试炼系统) – 中文版
+- [自定义试炼系统 (中文) ](./自定义试炼系统) – 中文版
 - [Misc](./Misc) – Other things not mentioned on the major system pages
 - [Configuration Files](./Configuration-Files) – Collection of all configuration files
