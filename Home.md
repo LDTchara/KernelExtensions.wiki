@@ -12,10 +12,10 @@ Each system has separate Chinese and English pages.
 
 | System / 系统 | English Page | 中文页面 |
 |---------------|--------------|----------|
-| Custom Trial / 自定义试炼 | [Custom Trial System](./Custom-Trial-System) | [自定义试炼系统](./zh/Custom-Trial-System) |
-| VM Attack / 虚拟机攻击 | [VM Attack System](./VM-Attack-System) | [VM攻击系统](./zh/VM-Attack-System) |
-| Aircraft Daemon / 飞机Daemon | [Aircraft Daemon System](./Aircraft-Daemon-System) | [飞机Daemon系统](./zh/Aircraft-Daemon-System) |
-| Misc / 杂项 | [Misc](./Misc) | [杂项](./zh/Misc) |
+| Custom Trial / 自定义试炼 | [Custom Trial System](./Custom-Trial-System) | [自定义试炼系统](./自定义试炼系统) |
+| VM Attack / 虚拟机攻击 | [VM Attack System](./VM-Attack-System) | [VM攻击系统](./VM攻击系统) |
+| Aircraft Daemon / 飞机Daemon | [Aircraft Daemon System](./Aircraft-Daemon-System) | [飞机Daemon系统](./飞机Daemon系统) |
+| Misc / 杂项 | [Misc](./Misc) | [杂项](./杂项) |
 
 ---
 
@@ -26,12 +26,12 @@ Browse by technical category.
 
 | Category / 分类 | English Page | 中文页面 |
 |-----------------|--------------|----------|
-| Executables / 可执行程序 | [Executables](./Executables) | [可执行程序](./zh/Executables) |
-| Daemons / 守护进程 | [Daemons](./Daemons) | [Daemon](./zh/Daemons) |
-| Actions / 自定义Action | [Actions](./Actions) | [Action](./zh/Actions) |
-| Configuration Files / 配置文件 | [Configuration-Files](./Configuration-Files) | [配置文件](./zh/Configuration-Files) |
-| Utility Classes / 工具类 | [Utility-Classes](./Utility-Classes) | [工具类](./zh/Utility-Classes) |
-| Patches & Harmony / 补丁 | [Patches-and-Harmony](./Patches-and-Harmony) | [Harmony补丁](./zh/Patches-and-Harmony) |
+| Executables / 可执行程序 | [Executables](./Executables) | [可执行程序](./可执行程序) |
+| Daemons / 守护进程 | [Daemons](./Daemons) | [自定义Daemon](./自定义Daemon) |
+| Actions / 自定义Action | [Actions](./Actions) | [自定义Action](./自定义Action) |
+| Configuration Files / 配置文件 | [Configuration-Files](./Configuration-Files) | [配置文件](./配置文件) |
+| Utility Classes / 工具类 | [Utility-Classes](./Utility-Classes) | [工具类](./工具类) |
+| Patches & Harmony / 补丁 | [Patches-and-Harmony](./Patches-and-Harmony) | [Harmony补丁](./Harmony补丁) |
 
 ---
 
@@ -39,9 +39,9 @@ Browse by technical category.
 
 | Page / 页面 | English | 中文 |
 |-------------|---------|------|
-| Installation / 安装 | [Installation](./Installation) | [安装](./zh/Installation) |
-| Extension Author Guide / 扩展作者指南 | [Extension-Author-Guide](./Extension-Author-Guide) | [扩展作者指南](./zh/Extension-Author-Guide) |
-| Changelog / 更新日志 | [Changelog](./Changelog) | [更新日志](./zh/Changelog) |
+| Installation / 安装 | [Installation](./Installation) | [安装与卸载](./安装与卸载) |
+| Extension Author Guide / 扩展作者指南 | [Extension-Author-Guide](./Extension-Author-Guide) | [扩展作者指南](./扩展作者指南) |
+| Changelog / 更新日志 | [Changelog](./Changelog) | [更新日志](./更新日志) |
 
 ---
 
