@@ -1,4 +1,5 @@
 # KernelExtensions Wiki
+[主页/home](home)
 ## 中文导航
 ### 按系统分类
 - [自定义试炼](自定义试炼系统)
