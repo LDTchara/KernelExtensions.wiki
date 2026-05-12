@@ -1,6 +1,38 @@
 # Changelog
 
+## 0.6.0 — Aircraft Daemon, Watermark & Stability Enhancements
 
+> Pre‑release · 2025
+
+### New Features
+- **Aircraft Daemon System (FlightDaemon)**
+  - Fully replaces the vanilla `AircraftDaemon` and is configured directly in the target computer XML: `<FlightDaemon FallDuration="90" OnFailed="Actions/failed.xml" OnSaved="Actions/saved.xml" />`.
+  - Configurable crash duration (`FallDuration`) with a linear countdown in immediate fall mode.
+  - Executes `OnFailed` / `OnSaved` action files on crash or repair, ideal for narrative integration.
+  - Provides a global altimeter overlay; activate with `ShowAircraftOverlay` / `HideAircraftOverlay` to see the aircraft’s altitude in real time without being connected. The overlay auto‑hides on crash.
+  - Added the `AttackAircraft` action (with optional `FallDuration`, overriding the daemon’s setting) and the `UploadAircraftSysFile` repair action.
+  - Core implementation contributed by **April_Crystal** — special thanks!
+- **Main Menu Rainbow Watermark**
+  - Displays `+ KernelExtensions <version>` in the top‑left of the main menu, with colours flowing smoothly over time — no jitter or looping.
+  - Positioned to the right of the ZeroDayToolKit watermark to avoid overlap.
+  - The watermark disappears automatically when the extension is unloaded, and Harmony patches are cleaned up uniformly.
+- **New Custom Action: `RenameNode`**
+  - Renames a node by its ID; the change takes effect immediately and persists in saves.
+
+### Improvements & Optimisations
+- **Harmony patch management**: uses a single static Harmony instance, and all patches are cleanly removed via `Unload()` when the extension exits.
+- **Aircraft button logic**: the “Exit..” button in `FlightDaemon` has been corrected to “Disconnect” and now properly executes a disconnection.
+- **Documentation overhaul**: detailed docs have moved to the GitHub Wiki, with bilingual navigation; new pages include the Extension Author Guide, Configuration Files reference, and more. The README has been streamlined accordingly.
+
+### Bug Fixes
+- Fixed a `KeyNotFoundException` crash in `AttackAircraft` when the target computer lacks a `FlightDaemon`.
+- Fixed a potential division‑by‑zero when `CrashDelay == 0`; the logic now triggers an instant crash.
+- Fixed an Access Violation in `CustomTrialExe.OnComplete` caused by calling `MusicManager.stop()` during certain audio states.
+- Fixed a typo: `AircraftFallStartsImmediatley` → `AircraftFallStartsImmediately`.
+- Fixed static dictionary not being cleaned up after aircraft crash, which could lead to a memory leak.
+- Fixed the `FlightDaemon` continuing to update altitude data after disconnecting from the target; updates are now automatically unsubscribed.
+
+---
 
 ## 0.5.0 — VMAttack System
 
