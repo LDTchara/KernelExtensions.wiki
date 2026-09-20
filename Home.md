@@ -3,6 +3,10 @@
 **KernelExtensions** 是一个基于 **Pathfinder API** 的 Hacknet 模组，为扩展作者提供高度可配置的试炼、虚拟机攻击、飞机守护进程以及一系列自定义动作。  
 **KernelExtensions** is a Hacknet mod using the **Pathfinder API**, providing highly configurable trials, VM attacks, an aircraft daemon, and a collection of custom actions for extension authors.
 
+> [!WARNING] 
+> KernelExtensions 的 Wiki 将从 GitHub Wiki 迁移到 [GitHub Pages](https://ldtchara.github.io/KernelExtensions/)，GitHub Wiki 上的页面将停留在 **0.6** 版本，不会再被维护。  
+> The KernelExtensions Wiki will be migrated from the GitHub Wiki to [GitHub Pages](https://ldtchara.github.io/KernelExtensions/), and the pages on the GitHub Wiki will remain at version **0.6** and will no longer be maintained.  
+
 ---
 
 ## 📖 系统导航 / System Navigation
