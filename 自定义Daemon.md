@@ -1,3 +1,7 @@
+> [!WARNING]
+> 本页对应 **KernelExtensions 0.6**，已停止维护。
+> 新版文档请访问 [KernelExtensions 文档站](https://ldtchara.github.io/KernelExtensions/)（0.7 及以后）。
+
 # 自定义 Daemon
 
 KernelExtensions 目前提供了一个自定义守护进程：**FlightDaemon**（飞机守护进程）。

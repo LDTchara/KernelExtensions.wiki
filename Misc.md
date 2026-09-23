@@ -1,3 +1,7 @@
+> [!WARNING]
+> This page documents **KernelExtensions 0.6** and is no longer maintained.
+> See the new documentation site: [KernelExtensions docs](https://ldtchara.github.io/KernelExtensions/) (0.7 and later).
+
 # Misc
 
 This page collects **KernelExtensions** components that do not belong to the three major systems (Custom Trial, VM Attack, Aircraft Daemon), but are equally useful — including custom Actions, utility classes, Harmony patches, and other auxiliary features.

@@ -1,3 +1,7 @@
+> [!WARNING]
+> This page documents **KernelExtensions 0.6** and is no longer maintained.
+> See the new documentation site: [KernelExtensions docs](https://ldtchara.github.io/KernelExtensions/) (0.7 and later).
+
 # Custom Actions
 
 KernelExtensions provides a set of custom Actions that can be invoked in any action file. All paths are relative to the extension root.

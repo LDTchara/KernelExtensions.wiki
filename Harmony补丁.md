@@ -1,3 +1,7 @@
+> [!WARNING]
+> 本页对应 **KernelExtensions 0.6**，已停止维护。
+> 新版文档请访问 [KernelExtensions 文档站](https://ldtchara.github.io/KernelExtensions/)（0.7 及以后）。
+
 # Harmony 补丁
 
 KernelExtensions 通过 Harmony 进行了几项轻量级补丁，以增强原版游戏功能。所有补丁均在模组加载时注入，卸载时自动移除。

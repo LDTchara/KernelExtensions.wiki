@@ -1,3 +1,7 @@
+> [!WARNING]
+> This page documents **KernelExtensions 0.6** and is no longer maintained.
+> See the new documentation site: [KernelExtensions docs](https://ldtchara.github.io/KernelExtensions/) (0.7 and later).
+
 # Custom Trial System
 
 The **Custom Trial** is a flexible, XML‑driven multi‑phase challenge framework.  

@@ -1,3 +1,7 @@
+> [!WARNING]
+> This page documents **KernelExtensions 0.6** and is no longer maintained.
+> See the new documentation site: [KernelExtensions docs](https://ldtchara.github.io/KernelExtensions/) (0.7 and later).
+
 # Aircraft Daemon System
 
 The **Aircraft Daemon** is a complete replacement for the vanilla `AircraftDaemon`. It supports custom crash durations, actions triggered on repair or crash, and provides a global altimeter overlay for story design.  

@@ -1,3 +1,7 @@
+> [!WARNING]
+> This page documents **KernelExtensions 0.6** and is no longer maintained.
+> See the new documentation site: [KernelExtensions docs](https://ldtchara.github.io/KernelExtensions/) (0.7 and later).
+
 # VM Attack System
 
 The **VM Attack** is a configurable module that simulates a system crash and forces the player to interact with the real file system to remove the lock.  

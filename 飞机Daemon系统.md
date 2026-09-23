@@ -1,3 +1,7 @@
+> [!WARNING]
+> 本页对应 **KernelExtensions 0.6**，已停止维护。
+> 新版文档请访问 [KernelExtensions 文档站](https://ldtchara.github.io/KernelExtensions/)（0.7 及以后）。
+
 # 飞机 Daemon 系统
 
 **飞机 Daemon** 是对原版 `AircraftDaemon` 的完全替代品，支持自定义坠落总时长、在修复或坠毁时触发动作，并提供全局高度计覆盖层以便于剧情设计。  

@@ -1,3 +1,7 @@
+> [!WARNING]
+> This page documents **KernelExtensions 0.6** and is no longer maintained.
+> See the new documentation site: [KernelExtensions docs](https://ldtchara.github.io/KernelExtensions/) (0.7 and later).
+
 # Patches & Harmony
 
 KernelExtensions applies several lightweight Harmony patches to enhance the vanilla game. All patches are injected when the mod loads and removed when it unloads.
